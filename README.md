@@ -2,7 +2,7 @@ FixForward – Appliance Warranty Manager
 
 About the Project
 
-FixForward is a C-based mini project designed to help users manage their household appliances and keep track of warranty information.
+FixForward is a C-based mini project designed to help users manage their household appliances and keep track of warranty information. Users can register appliances, monitor warranty periods and maintain service records through a simple menu driven interface.
 
 Features
 
@@ -14,10 +14,11 @@ Features
 - Track repair costs.
 
 Technology Used
-
 - Programming Language: C
 - Compiler: GCC
 - Development Environment: Visual Studio Code
+- Execution Environment: OnlineGDB compiler
+  
 
 Project Objective
 To make appliance warranty and maintenance information easier to organize and manage.
